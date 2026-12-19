@@ -162,3 +162,4 @@ video.unrulymedia.com, 947824792, RESELLER
 video.unrulymedia.com, 703273072, RESELLER
 video.unrulymedia.com, 201313863, RESELLER
 ownerdomain=dautovicb.github.io
+google.com, pub-1134885701890859, DIRECT, f08c47fec0942fa0
