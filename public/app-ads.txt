@@ -162,4 +162,6 @@ video.unrulymedia.com, 947824792, RESELLER
 video.unrulymedia.com, 703273072, RESELLER
 video.unrulymedia.com, 201313863, RESELLER
 google.com, pub-9846034111893897, DIRECT, f08c47fec0942fa0
+vungle.com, 6b27a8b3cd1040de1bbe428d, DIRECT, c107d686becd2d77
+liftoff.ai, 6b27a8b3cd1040de1bbe428d, DIRECT, c107d686becd2d77
 ownerdomain=dautovicb.github.io
