@@ -4,7 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Privacy Policy | Bake It Big!</title>
-    <meta name="description" content="Learn how Bake It Big! handles local saves, Unity advertising and analytics, iOS tracking permissions, and privacy requests." />
+    <meta name="description" content="Learn how Bake It Big! handles local saves, internet checks, optional analytics, ad privacy choices, iOS tracking, and data deletion." />
     <link rel="canonical" href="https://dautovicb.github.io/bake-it-big-privacy-policy/" />
     <link rel="stylesheet" href="/src/index.css" />
     <link rel="stylesheet" href="/src/privacy-policy.css" />
@@ -23,7 +23,7 @@
             <p class="privacy-eyebrow">Bake It Big! · Apple iOS</p>
             <h1 id="policy-title">Privacy Policy</h1>
             <p class="privacy-byline">Developed by Beriz Dautović</p>
-            <p class="privacy-byline">Last updated <time datetime="2026-12-02">December 2, 2026</time></p>
+            <p class="privacy-byline">Last updated <time datetime="2026-12-25">December 25, 2026</time></p>
           </header>
 
           <section aria-labelledby="introduction">
@@ -35,23 +35,31 @@
           <section aria-labelledby="information">
             <h2 id="information">2. Information We Collect</h2>
             <p><strong>Local game data.</strong> The game stores information locally on your device to save your progress and support gameplay. This includes virtual currency, bakery and location progress, unlocks, upgrades, objectives, tutorial status, audio preferences, and timing information used to calculate earnings while you are away.</p>
-            <p><strong>Unity Analytics.</strong> We use Unity Analytics to understand how often and how long people play and to improve the game. On first launch you can accept, decline, or choose your preferences individually. Unity Analytics starts collecting only if you allow Gameplay Analytics. While it is enabled, Unity may receive app launches, session activity and duration, device and app information, and an analytics identifier used to recognize repeat sessions. You can turn it off in the game’s settings.</p>
+            <p><strong>Internet connection.</strong> You need an internet connection to play. At startup and during play, the game checks connectivity by sending short requests to Google or Cloudflare. These services receive your IP address and technical details of the request. The checks run even if you decline analytics or tracking.</p>
+            <p><strong>Optional gameplay analytics.</strong> On first launch, choose <strong>Allow Analytics</strong> or <strong>No Analytics</strong>. If you allow analytics, Unity Analytics collects an installation identifier, device and app information, and session activity such as launches and play time. We use this information to understand how people play and improve the game. Your analytics choice is separate from advertising and tracking. You can <a href="#rights">change your choices or request deletion</a> later.</p>
             <p><strong>Support correspondence.</strong> If you email the developer, your message includes your email address and any information you choose to provide. This information is used to respond to your questions and handle support or privacy requests. Please avoid sending sensitive information that is unnecessary for your request.</p>
           </section>
 
           <section aria-labelledby="advertising">
             <h2 id="advertising">3. Advertising and In-App Purchases</h2>
-            <p>Bake It Big! uses Unity LevelPlay to manage rewarded ads and full-screen interstitial ads. Unity Ads is an advertising network that can serve ads through LevelPlay. You can choose to watch a rewarded ad to boost the in-game earnings you accumulated while away. Virtual currency and unlocks are earned through gameplay. The game has no in-app purchases.</p>
-            <p>Unity and participating ad partners may process device and app information, IP addresses, device identifiers, ad views, taps and completions, and SDK performance data. They use this information to deliver ads, measure their performance, and prevent fraud. Unity may share advertising data with advertising and measurement partners.</p>
-            <p>Ad providers may use data to personalize ads based on your interests where your privacy choices and applicable law allow. Bake It Big! requests network ads only if you allow Personalized Advertising in the game and tracking in iOS. The game passes the resulting consent and opt-out signals to LevelPlay and Unity Ads. You can play without ads if you decline either permission.</p>
-            <h3>App Tracking Transparency</h3>
-            <p>On iOS, if you enable Personalized Advertising and have yet to make a system tracking choice, the game uses Apple’s App Tracking Transparency (ATT) prompt before initializing advertising. If you allow tracking, advertising partners may access your device’s Identifier for Advertisers (IDFA) and use it to deliver or measure ads across apps and websites owned by other companies, subject to your other privacy choices and applicable law. If you decline or turn off tracking, iOS withholds the IDFA and you can keep playing.</p>
+            <p>Ads support Bake It Big! The game shows full-screen ads and offers optional rewarded ads, for example to boost earnings while you were away. There are no in-app purchases.</p>
+            <p>Unity LevelPlay manages ad requests and bidding. Unity Ads and Liftoff Monetize (Vungle) can provide ads. These services and their advertising and measurement partners may process your IP address, approximate location inferred from it, device and app information, identifiers, ad views, taps, completions and diagnostic data. They use this information to select and deliver ads, measure performance, prevent fraud and, when permitted, personalize ads.</p>
+            <h3>Ad privacy choices</h3>
+            <p>The game uses Google’s User Messaging Platform (UMP) to check which privacy messages apply and present choices where available. Google receives technical information such as your IP address and app information. Your device stores privacy choices and consent signals that the game and advertising services use to determine which ads can be requested.</p>
+            <p>Where consent is required, the game blocks network ads if you decline the device access or provider permissions it needs. If you allow those permissions but decline personalization, you may see contextual ads based on the app or other current circumstances.</p>
+            <p>Where the US privacy form applies, the game defaults to contextual ads while your choice is unknown. Choosing <strong>Do Not Sell or Share</strong> keeps ad requests contextual and the game sends opt-out signals to LevelPlay and Unity Ads. You can <a href="#rights">review your ad choices in Settings</a>.</p>
+            <h3>iOS tracking permission</h3>
+            <p>If your ad choices allow personalization and you have not yet made a tracking choice, the game may ask for permission through Apple’s App Tracking Transparency prompt. Personalized ads require both permission to track and ad privacy settings that allow personalization. With permission, ad partners may use the Identifier for Advertisers (IDFA) to personalize or measure ads across other companies’ apps and websites.</p>
+            <p>If you decline tracking, iOS withholds the IDFA. You can keep playing and may still see contextual ads. These ads still involve data processing for delivery, measurement and fraud prevention.</p>
           </section>
 
           <section aria-labelledby="services">
             <h2 id="services">4. Third-Party Services</h2>
             <p><strong>Apple.</strong> Apple distributes the game through the App Store and processes information under its own policies. See the <a href="https://www.apple.com/legal/privacy/">Apple Privacy Policy</a> and <a href="https://www.apple.com/legal/privacy/data/en/app-store/">App Store &amp; Privacy</a>.</p>
             <p><strong>Unity.</strong> The game uses the Unity engine, Unity Analytics, Unity Ads, and Unity LevelPlay. Unity describes its data use, sharing, and privacy choices in the <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity Game Player and App User Privacy Policy</a>.</p>
+            <p><strong>Liftoff.</strong> For information about Liftoff Monetize, its advertising partners and your opt-out and deletion options, see the <a href="https://liftoff.ai/privacy-policy/">Liftoff Privacy Policy</a>.</p>
+            <p><strong>Google and Cloudflare.</strong> Google provides the privacy messaging service and a connectivity check. Cloudflare provides another connectivity check. See the <a href="https://policies.google.com/privacy">Google Privacy Policy</a> and <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare Privacy Policy</a>.</p>
+            <p>These providers may process information outside your country. Their policies explain where they process data, the safeguards they use and how to contact them.</p>
             <p>The game does not require an account and does not operate a custom backend or cloud-save service.</p>
           </section>
 
@@ -59,8 +67,8 @@
             <h2 id="storage">5. Data Storage, Retention, and Security</h2>
             <p>Game progress and settings are stored locally using Unity PlayerPrefs, including a backup of the saved progress. This local storage is not encrypted by the game. Progress is saved periodically and when the app pauses or closes.</p>
             <p>Local game data remains on your device until it is removed or replaced. Device backups may retain this information according to your iOS and backup settings.</p>
-            <p>The game does not upload your saved gameplay progress to a developer-operated server. Unity receives analytics and advertising data as described above. Unity generally keeps raw analytics events for 13 months. Dashboard metrics and user profiles can remain until you request deletion or the developer removes them. <a href="https://docs.unity.com/en-us/analytics/faq">Unity Analytics retention and deletion FAQ</a></p>
-            <p>Unity and its ad partners retain advertising data according to their policies. Retention can vary with the type of data and why it is held, including for ad delivery, measurement, fraud prevention, or legal obligations. <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity’s policy on advertising data and retention</a></p>
+            <p>The game does not upload your saved gameplay progress to a developer-operated server. Unity generally keeps raw analytics events for 13 months. Dashboard metrics and user profiles can remain until you request deletion or the developer removes them. <a href="https://docs.unity.com/en-us/analytics/faq">Unity Analytics retention and deletion FAQ</a></p>
+            <p>Unity, Liftoff and their partners retain advertising data under their respective policies. Google and Cloudflare describe retention for their services in the policies linked above. Retention can vary with the type of data and why it is held, including for ad delivery, measurement, fraud prevention, or legal obligations. <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity’s policy on advertising data and retention</a></p>
             <p>Support correspondence may be retained to respond to your request and address related issues. You can request deletion using the contact details below, subject to any applicable retention obligations.</p>
             <p>No method of storage or transmission is completely secure. The developer cannot guarantee absolute security of information stored on your device or processed by third-party services.</p>
           </section>
@@ -78,11 +86,13 @@
             <ul>
               <li><strong>Gameplay analytics.</strong> Open <strong>Settings &gt; Privacy Preferences</strong>, turn off <strong>Gameplay Analytics</strong>, and tap <strong>Save &amp; Continue</strong> to stop collection.</li>
               <li><strong>iOS tracking.</strong> Open <strong>Settings &gt; Privacy &amp; Security &gt; Tracking</strong> and turn off tracking for <strong>Bake It Big!</strong> to withdraw permission. <a href="https://support.apple.com/en-us/102420">Apple’s tracking settings instructions</a></li>
-              <li><strong>Ad personalization.</strong> Turn off <strong>Personalized Advertising</strong> in the same panel and tap <strong>Save &amp; Continue</strong> to stop new ad requests. Tap the <strong>Data Privacy</strong> icon on a Unity ad, when available, to change your personalization choice or withdraw any consent you gave through the ad. Unity also provides privacy request options in its <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Game Player and App User Privacy Policy</a>.</li>
+              <li><strong>Ad privacy.</strong> In the game, open <strong>Settings &gt; Privacy Preferences &gt; Manage Ad Privacy</strong> when available. Use the form to change or withdraw consent, or to opt out of the sale or sharing of personal information for targeted advertising where offered. Confirm your choices in the form. If you see <strong>Retry Ad Privacy</strong>, check your connection and tap it to try again.</li>
             </ul>
             <h3>Request access or deletion</h3>
-            <p>Use <strong>Settings &gt; Privacy Preferences &gt; Delete Analytics Data</strong> and confirm to turn off analytics and request deletion of Unity Analytics data for this installation. The request can be saved offline and sent when a connection is available. For help with a request, access to analytics data, or deletion of support correspondence, email the developer using the contact details below. We may ask for enough information to identify the relevant data and verify your request. For advertising data Unity holds, use the privacy controls in the ad where available or email Unity at <a href="mailto:DPO@unity3d.com">DPO@unity3d.com</a>.</p>
-            <p>To remove your local game data, delete the app from your device. Restoring a device backup may restore saved data. Turning off analytics or tracking affects future collection or use covered by that setting. Deleting data already held by the developer or Unity requires a separate request.</p>
+            <p>Use <strong>Settings &gt; Privacy Preferences &gt; Delete Analytics Data</strong> and confirm to turn off analytics and request deletion of Unity Analytics data for this installation. If the connection drops, the game can save the request and send it when you reconnect. Your bakery progress stays on your device.</p>
+            <p>For help with a request, access to analytics data, or deletion of support correspondence, email the developer using the contact details below. We may ask for enough information to identify the relevant data and verify your request.</p>
+            <p>For advertising data held by Liftoff, use the request options in the <a href="https://liftoff.ai/privacy-policy/">Liftoff Privacy Policy</a>. For advertising data Unity holds, use the privacy controls in the ad where available or email Unity at <a href="mailto:DPO@unity3d.com">DPO@unity3d.com</a>.</p>
+            <p>To remove your local game data, delete the app from your device. Restoring a device backup may restore saved data. Turning off analytics or tracking affects future collection or use covered by that setting. Deleting data already held by the developer or a service provider requires a separate request.</p>
           </section>
 
           <section aria-labelledby="changes">
@@ -92,7 +102,7 @@
 
           <section aria-labelledby="contact">
             <h2 id="contact">9. Contact Information</h2>
-            <p>For privacy questions about Bake It Big!, contact:</p>
+            <p>For questions or privacy requests about Bake It Big!, contact the developer below.</p>
             <address>
               Beriz Dautović<br />
               <a href="mailto:bdautovic2@etf.unsa.ba">bdautovic2@etf.unsa.ba</a>
